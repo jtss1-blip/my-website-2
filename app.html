@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Number Guessing Game</title>
+  <style>
+    body { font-family: Arial; text-align: center; background-color: #f0f0f0; padding: 50px; }
+    input, button { font-size: 16px; padding: 5px; }
+    #message { margin-top: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<h1>Guess a Number between 1 and 10</h1>
+<input type="number" id="guess" min="1" max="10">
+<button onclick="checkGuess()">Guess!</button>
+
+<p id="message"></p>
+
+<script>
+  const number = Math.floor(Math.random() * 10) + 1;
+  function checkGuess() {
+    const guess = Number(document.getElementById('guess').value);
+    const msg = document.getElementById('message');
+    if(guess === number) {
+      msg.textContent = "🎉 Correct! You guessed the number!";
+    } else if(guess < number) {
+      msg.textContent = "Too low! Try again.";
+    } else {
+      msg.textContent = "Too high! Try again.";
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.header {
+  background-color: #1d3557;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.content {
+  background-color: white;
+  padding: 20px;
+  margin: 20px;
+}
+
+.tableau {
+  margin: 20px;
+  padding: 20px;
+  background-color: #e9ecef;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding-left: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #1d3557;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #e63946;
+}
+
